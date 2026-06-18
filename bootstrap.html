@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Bootstrap - A CSS framework for rapid front-end development with grid systems and components.">
+  <title>Bootstrap - My ePortfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="page-bootstrap">
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html#about" class="logo"><span class="logo-text">Sambhav Ghimire</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="html.html">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html" class="active">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="page-hero page-hero-bootstrap">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <a href="index.html" class="breadcrumb"><i class="fa-solid fa-house"></i> Home</a>
+      <h1>Bootstrap</h1>
+      <p class="topic-desc">A CSS framework that saves you a lot of time</p>
+      <div class="section-divider"></div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <section class="topic section-bootstrap" id="bootstrap">
+    <div class="section-bg-pattern"></div>
+    <div class="topic-inner">
+
+      <div class="content-grid">
+        <div class="card fade-in">
+          <div class="card-accent"></div>
+          <div class="card-icon"><i class="fa-brands fa-bootstrap"></i></div>
+          <h3>What's Bootstrap?</h3>
+          <p>Bootstrap is a free front-end framework made by the guys at Twitter (back in the day). It gives you a bunch
+            of pre-made CSS classes and components so you don't have to write everything from scratch. Need a navbar?
+            There's a class for that. Need a grid layout? Just use row and col classes.</p>
+          <p>Its really handy when you want to build something fast without spending hours tweaking CSS. The downside is
+            a lot of Bootstrap sites can end up looking the same if you don't customize things.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div class="card-accent"></div>
+          <div class="card-icon"><i class="fa-solid fa-toolbox"></i></div>
+          <h3>What makes it useful</h3>
+          <ul class="feature-list">
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-grip"></i></div>
+              <div><strong>Grid system</strong> — 12-column layout that handles responsiveness automatically</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-shapes"></i></div>
+              <div><strong>Components</strong> — buttons, cards, modals, navbars, dropdowns — all ready to use</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-wrench"></i></div>
+              <div><strong>Utility classes</strong> — quick helpers for margins, padding, text alignment, colors</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-mobile-screen-button"></i></div>
+              <div><strong>Mobile-first</strong> — designed to work on small screens first, then scale up</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="figure-container fade-in">
+        <img src="images/bootstrap.png" alt="Bootstrap Grid System" class="section-figure">
+        <p class="figure-caption"><i class="fa-solid fa-image"></i> Figure 4: Bootstrap 12-Column Grid System</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-accent"></div>
+        <div class="card-icon"><i class="fa-solid fa-terminal"></i></div>
+        <h3>Quick example</h3>
+        <div class="code-box">
+          <div class="code-top">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="file-name">bootstrap-grid.html</span>
+            <button class="copy-btn" onclick="copyCode(this)" title="Copy code"><i
+                class="fa-regular fa-copy"></i></button>
+          </div>
+          <pre><code>&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-md-4"&gt;First column&lt;/div&gt;
+    &lt;div class="col-md-4"&gt;Second column&lt;/div&gt;
+    &lt;div class="col-md-4"&gt;Third column&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+        </div>
+      </div>
+
+      <!-- Page Navigation -->
+      <div class="page-nav fade-in">
+        <a href="css.html" class="page-nav-btn prev"><i class="fa-solid fa-arrow-left"></i> CSS</a>
+        <a href="javascript.html" class="page-nav-btn next">JavaScript <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo"><span class="logo-text">Sambhav Ghimire</span></a>
+        <p>A full stack development ePortfolio covering the essentials of modern web technologies.</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="fullstack.html">Full Stack</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="bootstrap.html">Bootstrap</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 — My Full Stack ePortfolio. All rights reserved.</p>
+      <a href="#" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><i
+          class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

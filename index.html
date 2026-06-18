@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="A professional ePortfolio showcasing full stack development skills including HTML, CSS, Bootstrap, and JavaScript.">
+  <title>My ePortfolio - Full Stack Development</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#about" class="logo"><span class="logo-text">Sambhav Ghimire</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="html.html">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="intro" id="hero">
+    <div class="hero-bg-image" style="background-image: url('images/hero.png');"></div>
+    <div class="hero-overlay"></div>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <span class="hero-badge"><i class="fa-solid fa-rocket"></i> Full Stack Developer</span>
+      <h1>Full Stack Development <br>ePortfolio</h1>
+      <p>Hi! This is my portfolio where I talk about what I've learned so far in web development. I cover the basics of
+        full stack, HTML, CSS, Bootstrap, and JavaScript the core stuff that makes the web work.</p>
+      <div class="intro-links">
+        <a href="fullstack.html" class="btn-main"><i class="fa-solid fa-arrow-right"></i> Get Started</a>
+        <a href="javascript.html" class="btn-ghost"><i class="fa-brands fa-js"></i> Jump to JS</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="5">0</span>
+          <span class="stat-label">Topics Covered</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="4">0</span>
+          <span class="stat-label">Code Examples</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="3">0</span>
+          <span class="stat-label">Stack Layers</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </header>
+
+  <!-- About Me -->
+  <section class="about-me" id="about">
+    <div class="about-inner">
+      <div class="about-card fade-in">
+        <div class="about-avatar">
+          <i class="fa-solid fa-user-astronaut"></i>
+        </div>
+        <div class="about-info">
+          <span class="about-badge"><i class="fa-solid fa-circle-check"></i> Web Developer</span>
+          <h2>Hello, my name is <span class="about-name">Sambhav Ghimire</span></h2>
+          <p>I'm a passionate web developer with a strong interest in building modern, responsive, and user-friendly
+            websites. This ePortfolio showcases my journey through the fundamentals of full stack development from
+            HTML and CSS to JavaScript and beyond.</p>
+          <div class="about-skills">
+            <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span class="skill-tag"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+            <span class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fa-solid fa-layer-group"></i> Full Stack</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topic Cards Grid -->
+  <section class="topics-hub" id="topics">
+    <div class="hub-inner">
+      <div class="section-header">
+        <span class="section-number" style="color:rgba(129,140,248,0.3);">00</span>
+        <h2>Explore Topics</h2>
+        <p class="topic-desc">Click any topic below to dive into its dedicated page</p>
+        <div class="section-divider" style="background:linear-gradient(90deg,#818cf8,transparent);"></div>
+      </div>
+
+      <div class="hub-grid">
+        <!-- Full Stack Card -->
+        <a href="fullstack.html" class="hub-card hub-fullstack fade-in">
+          <div class="hub-card-bg"></div>
+          <div class="hub-card-content">
+            <div class="hub-card-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Full Stack Development</h3>
+            <p>What it actually means and why its useful to know</p>
+            <span class="hub-card-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- HTML Card -->
+        <a href="html.html" class="hub-card hub-html fade-in">
+          <div class="hub-card-bg"></div>
+          <div class="hub-card-content">
+            <div class="hub-card-icon"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML</h3>
+            <p>The foundation of every single web page out there</p>
+            <span class="hub-card-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- CSS Card -->
+        <a href="css.html" class="hub-card hub-css fade-in">
+          <div class="hub-card-bg"></div>
+          <div class="hub-card-content">
+            <div class="hub-card-icon"><i class="fa-brands fa-css3-alt"></i></div>
+            <h3>CSS</h3>
+            <p>Making things look good (or at least not ugly)</p>
+            <span class="hub-card-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- Bootstrap Card -->
+        <a href="bootstrap.html" class="hub-card hub-bootstrap fade-in">
+          <div class="hub-card-bg"></div>
+          <div class="hub-card-content">
+            <div class="hub-card-icon"><i class="fa-brands fa-bootstrap"></i></div>
+            <h3>Bootstrap</h3>
+            <p>A CSS framework that saves you a lot of time</p>
+            <span class="hub-card-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+
+        <!-- JavaScript Card -->
+        <a href="javascript.html" class="hub-card hub-javascript fade-in">
+          <div class="hub-card-bg"></div>
+          <div class="hub-card-content">
+            <div class="hub-card-icon"><i class="fa-brands fa-js"></i></div>
+            <h3>JavaScript</h3>
+            <p>The part that makes websites actually do stuff</p>
+            <span class="hub-card-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo"><span class="logo-text">Sambhav Ghimire</span></a>
+        <p>A full stack development ePortfolio covering the essentials of modern web technologies.</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="fullstack.html">Full Stack</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="bootstrap.html">Bootstrap</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 — My Full Stack ePortfolio. All rights reserved.</p>
+      <a href="#hero" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

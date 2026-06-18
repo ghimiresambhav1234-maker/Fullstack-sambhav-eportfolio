@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="CSS - Cascading Style Sheets. Learn about selectors, box model, flexbox, grid, and media queries.">
+  <title>CSS - My ePortfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="page-css">
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html#about" class="logo"><span class="logo-text">Sambhav Ghimire</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="html.html">HTML</a></li>
+        <li><a href="css.html" class="active">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html">JavaScript</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="page-hero page-hero-css">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <a href="index.html" class="breadcrumb"><i class="fa-solid fa-house"></i> Home</a>
+      <h1>CSS</h1>
+      <p class="topic-desc">Making things look good (or at least not ugly)</p>
+      <div class="section-divider"></div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <section class="topic section-css" id="css">
+    <div class="section-bg-pattern"></div>
+    <div class="topic-inner">
+
+      <div class="content-grid">
+        <div class="card fade-in">
+          <div class="card-accent"></div>
+          <div class="card-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <h3>What does CSS do?</h3>
+          <p>CSS stands for Cascading Style Sheets. If HTML is the structure, CSS is the paint and decoration. It
+            controls things like colors, fonts, spacing, layout basically everything visual. You can also do
+            animations and make pages responsive so they look decent on phones too.</p>
+          <p>Honestly CSS can be tricky sometimes. Centering a div used to be a meme for a reason. But once you get the
+            hang of flexbox and grid, things get a lot easier.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div class="card-accent"></div>
+          <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>Main concepts</h3>
+          <ul class="feature-list">
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-crosshairs"></i></div>
+              <div><strong>Selectors</strong> — how you pick which elements to style (by tag name, class, or ID)</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-box"></i></div>
+              <div><strong>Box Model</strong> — every element is a box with content, padding, border, and margin</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-table-columns"></i></div>
+              <div><strong>Flexbox &amp; Grid</strong> — modern layout tools that replaced old float-based layouts</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-mobile-screen"></i></div>
+              <div><strong>Media queries</strong> — let you write different styles for different screen sizes</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="figure-container fade-in">
+        <img src="images/css.png" alt="CSS Box Model Diagram" class="section-figure">
+        <p class="figure-caption"><i class="fa-solid fa-image"></i> Figure 3: The CSS Box Model</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-accent"></div>
+        <div class="card-icon"><i class="fa-solid fa-terminal"></i></div>
+        <h3>Quick example</h3>
+        <div class="code-box">
+          <div class="code-top">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="file-name">style.css</span>
+            <button class="copy-btn" onclick="copyCode(this)" title="Copy code"><i
+                class="fa-regular fa-copy"></i></button>
+          </div>
+          <pre><code>.card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 2rem;
+  color: white;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}</code></pre>
+        </div>
+      </div>
+
+      <!-- Page Navigation -->
+      <div class="page-nav fade-in">
+        <a href="html.html" class="page-nav-btn prev"><i class="fa-solid fa-arrow-left"></i> HTML</a>
+        <a href="bootstrap.html" class="page-nav-btn next">Bootstrap <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo"><span class="logo-text">Sambhav Ghimire</span></a>
+        <p>A full stack development ePortfolio covering the essentials of modern web technologies.</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="fullstack.html">Full Stack</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="bootstrap.html">Bootstrap</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 — My Full Stack ePortfolio. All rights reserved.</p>
+      <a href="#" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><i
+          class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

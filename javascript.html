@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="JavaScript - The programming language that makes websites interactive with DOM manipulation and events.">
+  <title>JavaScript - My ePortfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="page-javascript">
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html#about" class="logo"><span class="logo-text">Sambhav Ghimire</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fullstack.html">Full Stack</a></li>
+        <li><a href="html.html">HTML</a></li>
+        <li><a href="css.html">CSS</a></li>
+        <li><a href="bootstrap.html">Bootstrap</a></li>
+        <li><a href="javascript.html" class="active">JavaScript</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <header class="page-hero page-hero-javascript">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <a href="index.html" class="breadcrumb"><i class="fa-solid fa-house"></i> Home</a>
+      <span class="section-number">05</span>
+      <h1>JavaScript</h1>
+      <p class="topic-desc">The part that makes websites actually do stuff</p>
+      <div class="section-divider"></div>
+    </div>
+  </header>
+
+  <!-- Content -->
+  <section class="topic section-javascript" id="javascript">
+    <div class="section-bg-pattern"></div>
+    <div class="topic-inner">
+
+      <div class="content-grid">
+        <div class="card fade-in">
+          <div class="card-accent"></div>
+          <div class="card-icon"><i class="fa-brands fa-js"></i></div>
+          <h3>Why JavaScript matters</h3>
+          <p>JavaScript (or JS) is what brings a web page to life. HTML gives you structure, CSS makes it look nice, but
+            JavaScript is what makes things interactive. Click a button and something happens? That's JS. Form
+            validation? JS. Loading new content without refreshing the page? Also JS.</p>
+          <p>Its the only programming language that runs natively in web browsers, which is why its everywhere. And with
+            Node.js, you can even use it on the server side now.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div class="card-accent"></div>
+          <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Key things I've learned</h3>
+          <ul class="feature-list">
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-box-archive"></i></div>
+              <div><strong>Variables</strong> — use let and const to store values (var is the old way)</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-gears"></i></div>
+              <div><strong>Functions</strong> — blocks of code you can reuse whenever you need them</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div><strong>DOM manipulation</strong> — changing the page content and styles using JavaScript</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-bolt"></i></div>
+              <div><strong>Events</strong> — reacting to user actions like clicks, key presses, scrolling</div>
+            </li>
+            <li>
+              <div class="feature-marker"><i class="fa-solid fa-bars-staggered"></i></div>
+              <div><strong>Arrays &amp; Objects</strong> — ways to organize and store collections of data</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="figure-container fade-in">
+        <img src="images/javascript.png" alt="JavaScript Event Flow" class="section-figure">
+        <p class="figure-caption"><i class="fa-solid fa-image"></i> Figure 5: JavaScript Event-Driven Flow</p>
+      </div>
+
+      <div class="card fade-in">
+        <div class="card-accent"></div>
+        <div class="card-icon"><i class="fa-solid fa-terminal"></i></div>
+        <h3>Quick example</h3>
+        <div class="code-box">
+          <div class="code-top">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="file-name">script.js</span>
+            <button class="copy-btn" onclick="copyCode(this)" title="Copy code"><i
+                class="fa-regular fa-copy"></i></button>
+          </div>
+          <pre><code>let btn = document.querySelector('#greetBtn');
+
+btn.addEventListener('click', function() {
+  let name = prompt('What is your name?');
+  document.querySelector('#result')
+    .textContent = 'Hey ' + name + ', welcome!';
+});</code></pre>
+        </div>
+      </div>
+
+      <!-- Page Navigation -->
+      <div class="page-nav fade-in">
+        <a href="bootstrap.html" class="page-nav-btn prev"><i class="fa-solid fa-arrow-left"></i> Bootstrap</a>
+        <a href="index.html" class="page-nav-btn next">Home <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo"><span class="logo-text">Sambhav Ghimire</span></a>
+        <p>A full stack development ePortfolio covering the essentials of modern web technologies.</p>
+      </div>
+      <div class="footer-nav">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="fullstack.html">Full Stack</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="bootstrap.html">Bootstrap</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 — My Full Stack ePortfolio. All rights reserved.</p>
+      <a href="#" class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><i
+          class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
